@@ -1,3 +1,4 @@
+```
 Notes from the LI JavaScript Team
 
 TODO:
@@ -36,3 +37,4 @@ inject("a-base", function(aBase) {
 inject("a", "jQuery", function(a, $) {
   a.myABaseModule
 })
+```
