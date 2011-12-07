@@ -17,16 +17,17 @@ Proposal Support
 ===
 
 * [Async/A](http://wiki.commonjs.org/wiki/Modules/Async/A) - fully supported
+* [AMD or Transport/C](http://wiki.commonjs.org/wiki/Modules/AsynchronousDefinition) - mostly supported
+  * AMD is not a direct requirement, as Cross Domain + XHR can satisfy most conditions that AMD set out to solve, without the need to wrap modules in calls that make them script tag compatible.
+  * require() does not take an array[] yet like requirejs
+  * code and tests are not fully enabled
 
 Planned Support
 ===
 
-* [Modules/SetExports](http://wiki.commonjs.org/wiki/Modules/SetExports) - pending ratify
+* [Modules/SetExports](http://wiki.commonjs.org/wiki/Modules/SetExports) - fully supported
 
 Not Planned Support
 ===
-
-* [Transport/C](http://wiki.commonjs.org/wiki/Modules/AsynchronousDefinition) - using XHR cross domain instead
-  * note: this also applies to Transport/A, Transport/B, and Transport/D as well
 * [Modules/Metadata](http://wiki.commonjs.org/wiki/Modules/Metadata) - no use cases yet
 * [Packages 1.0](http://wiki.commonjs.org/wiki/Packages/1.0) - no uses cases yet
