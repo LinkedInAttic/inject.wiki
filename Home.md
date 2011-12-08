@@ -46,3 +46,5 @@ From here, you can...
 * do additional asynchronous calls with require.ensure()
 * set up cross-domain functionality with require.setCrossDomain()
 * use AMD-compliant modules with define()
+
+Visit the [Advanced Usage Guide](https://github.com/Jakobo/inject/wiki/Advanced-Usage) for additional API information.
