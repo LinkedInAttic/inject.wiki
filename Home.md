@@ -38,6 +38,10 @@ To use inject, place the following script tags into the `<head>` of your documen
 * **require.setModuleRoot** is the location of ALL your JS modules. Based on the directory structure above, they are located in the `js/modules` directory.
 * **require.run** executes your main entry point, whatever it may be. Given the above directory structure, it will run the `program.js` file in your module root (from require.setModuleRoot). The `.js` is added automatically.
 
+Writing Some Modules
+===
+When you're ready to write your own modules, have a look at the [CommonJS Module Examples](https://github.com/Jakobo/inject/wiki/CommonJS-Module-Examples) to get started.
+
 Next Steps
 ===
 From here, you can...
