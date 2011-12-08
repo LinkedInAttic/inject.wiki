@@ -54,12 +54,13 @@ require.addRule(String|RegExp:match, [Integer:weight], Object:rule)
 
 **Inject Specific** `addRule` is used for adding additional path handling and execution rules to module statements requested by all `require.*` methods. **match** refers to either a string or regular expression to test against. Strings are tested with a `toLowerCase()` comparison, while regexes are invoked via their `test()` method. If the match evaluates to true, the rules will be applied. Rules are formed like the following object (all attributes are optional):
 
-```
+```js
 {
-  path: String|Function
+  path: String|Function,
   pointcuts: {
-    before: Function
+    before: Function,
     after: Function
+}
 ```
 
 * **rule.path** set either a string (immediate replacement) or a Function for handling path resolution. The function receives the moduleId as its only parameter, and returns the new path to replace the existing one.
