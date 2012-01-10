@@ -4,7 +4,7 @@ This page is designed to get you up and running with the latest version of Injec
 
 Download Inject
 ===
-The latest version of inject is always available via the source repository at https://github.com/Jakobo/inject/downloads. The most recent version is usually at the top, and inside is the required JS and optional HTML files. Copy them to your own server.
+The latest version of inject is always available via the source repository at https://github.com/linkedin/inject/downloads. The most recent version is usually at the top, and inside is the required JS and optional HTML files. Copy them to your own server.
 
 Adding Inject to Your Page
 ===
@@ -40,7 +40,7 @@ To use inject, place the following script tags into the `<head>` of your documen
 
 Writing Some Modules
 ===
-When you're ready to write your own modules, have a look at the [CommonJS Module Examples](https://github.com/Jakobo/inject/wiki/CommonJS-Module-Examples) to get started.
+When you're ready to write your own modules, have a look at the [CommonJS Module Examples](https://github.com/linkedin/inject/wiki/CommonJS-Module-Examples) to get started.
 
 Next Steps
 ===
@@ -51,4 +51,4 @@ From here, you can...
 * set up cross-domain functionality with require.setCrossDomain()
 * use AMD-compliant modules with define()
 
-Visit the [Advanced Usage Guide](https://github.com/Jakobo/inject/wiki/Advanced-Usage) for additional API information.
+Visit the [Advanced Usage Guide](https://github.com/linkedin/inject/wiki/Advanced-Usage) for additional API information.
