@@ -66,7 +66,7 @@ require.addRule(String|RegExp:match, [Integer:weight], Object:rule)
 * **rule.path** set either a string (immediate replacement) or a Function for handling path resolution. The function receives the moduleId as its only parameter, and returns the new path to replace the existing one.
 * **rule.pointcuts** an object that describes functions that run both before and after the included code. This can be used with non Common-JS compliant code to set up module.exports, clear the collisions in the namespace, or otherwise insulate the code and sandbox it.
 
-Examples for both addrule items can be found in the [addRule Example](https://github.com/Jakobo/inject/blob/master/examples/addrule.html), which loads both jQuery and jQueryUI items using a mix of addRule matches and pointcuts.
+Examples for both addrule items can be found in the [addRule Example](https://github.com/linkedin/inject/blob/master/examples/addrule.html), which loads both jQuery and jQueryUI items using a mix of addRule matches and pointcuts.
 
 require.run(String:module)
 ===
