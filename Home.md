@@ -30,7 +30,7 @@ To use inject, place the following script tags into the `<head>` of your documen
 ```html
 <script type="text/javascript" src="inject.js"></script>
 <script type="text/javascript">
-  reqiure.setModuleRoot("http://example.com/js/modules");
+  require.setModuleRoot("http://example.com/js/modules");
   require.run("program");
 </script>
 ```
