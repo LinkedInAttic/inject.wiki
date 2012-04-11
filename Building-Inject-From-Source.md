@@ -14,7 +14,34 @@ Building
 ===
 `cake build`
 
-Info about build options here
+```
+--config-file           Load in a json file as config. Defaults to: null.
+
+--project-name          Used in default config to specify final output for raw
+                        and min "targets". Defaults to: "inject".
+
+--project-version       Used in default config to add version folders to "out"
+                        directory. Defaults to: "dev".
+
+--temporary-directory   Where to save temporary files. Gets deleted after
+                        build. Defaults to: "./tmp/".
+
+--output-directory      Where to save compressed/compiled files. Defaults to:
+                        "./artifacts/".
+
+--with-ie               Add IE 6/7 support. Adds a localStorage and JSON shim
+                        (by default, named: ie-localstorage-json-shim.js). Both
+                        are required for lscache. Defaults to true.
+
+--without-xd            Remove Porthole. Porthole is only used when requiring
+                        files cross-domain. Defaults to false.
+
+--without-json          Force JSON support to be dropped. Defaults to false.
+
+--compilation-level     Level to compile output js to. If WHITESPACE_ONLY is
+                        selected then pretty formatting is used. Defaults to
+                        SIMPLE_OPTIMIZATIONS.
+```
 
 Verifying Tests
 ===
