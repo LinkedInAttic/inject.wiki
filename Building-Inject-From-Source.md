@@ -12,7 +12,7 @@ Setting Up
 
 Building
 ===
-`cake build`
+`cake build` can be used in order to build the project from source. Doing such enables advanced compilation options, including disabling the IE support if you don't find yourself needing to support past browsers.
 
 ```
 --config-file           Load in a json file as config. Defaults to: null.
