@@ -45,3 +45,8 @@ Building
 
 Verifying Tests
 ===
+With a build of inject in the `dev` directory, you can run the tests from any browser. First, start the server:
+
+`node testserver.js`
+
+You can then run the tests by hitting http://localhost:4000/tests/index.html in your browser. We have a suite of tests that cover inject-specific integration, the CommonJS specification, and the AMD tests.
