@@ -1,6 +1,6 @@
 If you have a library you'd like to use, here are some addRule lines that can make your favorite library CommonJS compliant.
 
-h1. jQuery
+# jQuery
 (works by default using AMD or...)
 ```js
 require.addRule(/^jquery$/, {
@@ -18,7 +18,7 @@ require.addRule(/^jquery$/, {
 });
 ```
 
-h1. Modernizr
+# Modernizr
 ```js
 require.addRule(/^modernizr$/i, {
   path: "modernizr.js",
