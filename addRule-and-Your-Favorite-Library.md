@@ -1,7 +1,6 @@
 If you have a library you'd like to use, here are some addRule lines that can make your favorite library CommonJS compliant.
 
 # jQuery
-(works by default using AMD or...)
 ```js
 require.addRule(/^jquery$/, {
   path: "jquery.js",
