@@ -5,10 +5,6 @@ If you have a library you'd like to use, here are some addRule lines that can ma
 require.addRule(/^jquery$/, {
   path: "jquery.js",
   pointcuts: {
-    before: function() {
-      // disable amd
-      define.amd.jquery = false;
-    },
     after: function() {
       module.setExports(jQuery.noConflict());
       delete window["jQuery"];
