@@ -11,8 +11,8 @@ CommonJS Proposal Support
 * [Async/A](http://wiki.commonjs.org/wiki/Modules/Async/A) - fully supported
 * [AMD or Transport/C](http://wiki.commonjs.org/wiki/Modules/AsynchronousDefinition) - mostly supported
   * AMD is not a direct requirement, as Cross Domain + XHR can satisfy most conditions that AMD set out to solve, without the need to wrap modules in calls that make them script tag compatible.
-  * require() does not take an array[] yet like requirejs
-  * code and tests are not fully enabled
+  * require() does not take an array[] yet like requirejs (pre 0.4.0)
+  * code and tests are not fully enabled (pre 0.4.0)
 * [Modules/SetExports](http://wiki.commonjs.org/wiki/Modules/SetExports) - fully supported
 
 Not Planned
