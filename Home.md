@@ -1,7 +1,5 @@
 # Inject Wiki
 
-Making rennovations today...please be patient. :)
-
 ## All Versions
 * [[CommonJS Support]]
 * [[CommonJS Module Examples]]
