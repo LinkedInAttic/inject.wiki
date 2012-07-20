@@ -13,7 +13,7 @@ Looking to Upgrade Inject? This migration guide can be a huge asset. To use the 
 * require.addRule() => Inject.addRule()
 * require.setExpires() => Inject.setExpires()
 * require.setCrossDomain() => Inject.setCrossDomain()  
-  **this method also has changes (see below)
+  **this method also has changes (see below)**
 * require.setModuleRoot() => Inject.setModuleRoot()  
   **this method also has changes (see below)**
 * Inject.defineAs() => Inject.INTERNAL.defineExecutingModuleAs()  
