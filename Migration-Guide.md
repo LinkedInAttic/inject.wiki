@@ -26,6 +26,8 @@ Looking to Upgrade Inject? This migration guide can be a huge asset. To use the 
   This was always intended as an internal method that needed to be reachable from the eval() scope
 
 **APIs with Changes** the following APIs have been changed. Notes for integration are included.
+* require.clearCache() => Inject.clearCache()  
+  This no longer takes a parameter, and simply clears the localStorage cache for Inject
 * require.setModuleRoot() => Inject.setModuleRoot()  
   setModuleRoot() now requires an ending slash
 * require.setCrossDomain() => Inject.setCrossDomain()
