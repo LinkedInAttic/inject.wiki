@@ -37,7 +37,7 @@ Looking to Upgrade Inject? This migration guide can be a huge asset. To use the 
 * update `relay,.html` file to new version (cross domain only)  
   Inside of `relay.html` there is a new directive `ALLOWED_DOMAIN` which you can set to the domain running inject. This will take advantage of easyXDM's added security.
 * upload new `relay.swf` to a location accessible to both domains (cross domain only)
-* You may need to change some paths if you were using addRule() plus relative information. Against the spec, earlier versions of Inject were calculating relative module identifiers as relative module paths. While 99% of the time this was not an issue, if you had `a` map to `dir/a` and inside `dir/a` you would require `./b`, originally it would resolve to `dir/b` which was incorrect. It should be relative to the module's identifier (`a` in this example).
+* Module paths for `require()` which were depending on relative information to be based on path will need to be updated. The proper implementation requires relative information to be based on the module's ID at invocation, not its path at resolution. This change should only affect people depending on `addRule()` in combination with relative requires.
 
 ## 0.2.x => 0.3.x
 No migration notes are available from this release.
