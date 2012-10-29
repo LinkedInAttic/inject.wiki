@@ -2,6 +2,7 @@
 
 ## All Versions
 * [[CommonJS Support]]
+* [[AMD JS Support]]
 * [[CommonJS Module Examples]]
 * [[Migration Guide]]
 
