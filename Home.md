@@ -7,7 +7,7 @@
 * [[Migration Guide]]
 * [[Contributing to Inject]]
 
-## 0.4.x (work in progress)
+## 0.4.x
 * [[Getting Started|0.4.x Getting Started]]
 * [[Advanced Usage|0.4.x Advanced Usage]]
 * [[Building Inject From Source|0.4.x Building Inject From Source]]
