@@ -5,6 +5,7 @@
 * [[AMD JS Support]]
 * [[CommonJS Module Examples]]
 * [[Migration Guide]]
+* [[Contributing to Inject]]
 
 ## 0.4.x (work in progress)
 * [[Getting Started|0.4.x Getting Started]]
