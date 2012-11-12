@@ -4,6 +4,7 @@
 * [[CommonJS Support]]
 * [[AMD JS Support]]
 * [[CommonJS Module Examples]]
+* [[Common Minification Problems]]
 * [[Migration Guide]]
 
 ## 0.4.x
