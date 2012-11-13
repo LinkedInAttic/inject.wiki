@@ -18,5 +18,7 @@
 * [[Non CJS/AMD Library Support|0.3.x addRule and Your Favorite Library]]
 
 ## Specification Support and Notes
+* [[Roadmap]]
+* [[Changelog]]
 * [[CommonJS Support]]
 * [[AMD Support]]
