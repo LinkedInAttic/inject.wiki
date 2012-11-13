@@ -1,8 +1,6 @@
 # Inject Wiki
 
 ## All Versions
-* [[CommonJS Support]]
-* [[AMD JS Support]]
 * [[CommonJS Module Examples]]
 * [[Common Minification Problems]]
 * [[Migration Guide]]
@@ -18,3 +16,7 @@
 * [[Advanced Usage|0.3.x Advanced Usage]]
 * [[Building Inject From Source|0.3.x Building Inject From Source]]
 * [[Non CJS/AMD Library Support|0.3.x addRule and Your Favorite Library]]
+
+## Specification Support and Notes
+* [[CommonJS Support]]
+* [[AMD Support]]
