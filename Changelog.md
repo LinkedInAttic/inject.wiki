@@ -1,0 +1,130 @@
+# 0.4.0
+**Backwards Compatibility Issues**
+* The new Cross Domain library (easyXDM) requires a new configuration
+* Public API Cleanup
+
+**New Features**
+* Inject.setUseSuffix available for toggling automatic suffix appending
+* setCacheKey now allows you to upgrade files and not run into localStorage conflicts
+
+**Bug Fixes**
+* Query string problems in relative URLs  
+  https://github.com/linkedin/inject/issues/171
+* setModuleRoot and IE9 compatibility  
+  https://github.com/linkedin/inject/issues/170
+* IE Compatibility w/ Executor  
+  https://github.com/linkedin/inject/issues/164
+
+**Dev Features**
+* JSDoc implemented as our standard commenting format (and now it's all commented)
+* Pure JavaScript Release (no CoffeeScript)
+* New Build System (node makefile.js)
+* Change of internal library from Porthole to EasyXDM
+* Change from Google Closure to UglifyJS
+
+***
+
+# 0.3.1
+**Bug Fixes**
+* Minified asset had syntax error due to compression  
+  https://github.com/linkedin/inject/issues/133
+
+***
+
+# 0.3.0
+**Breaks Backwards Compatibility**
+* jQuery automatic AMD support removed
+
+**Bug Fixes**
+* Resolution of debugging sourceURLs issues introduced in 0.2.4  
+  https://github.com/linkedin/inject/issues/124
+* applyRules (Rules Engine) now lets adjusted rules continue through the stack
+  https://github.com/linkedin/inject/issues/116
+* requiring a file via different module paths misses cache  
+  https://github.com/linkedin/inject/issues/118
+* require.ensure mandates the first parameter is an array  
+  https://github.com/linkedin/inject/issues/117
+* require.clearCache fixes  
+  https://github.com/linkedin/inject/issues/115
+
+**Dev Features**
+* lscache upgraded to latest version
+
+***
+
+# 0.2.4
+**Bug Fixes**
+* Syntax Errors in Minified Source  
+  https://github.com/linkedin/inject/issues/92
+* setExports needs to accept a function  
+  https://github.com/linkedin/inject/issues/91
+* Relative module IDs resolve properly (compliance w/ AMD)  
+  https://github.com/linkedin/inject/issues/86
+* Require.manifest handles string values properly  
+  https://github.com/linkedin/inject/issues/82
+
+***
+
+# 0.2.3
+**New Features**
+* AMD Compliance (100%)
+* Modules 1.1.1 Compliance
+* Official release of the IE 6/7 Shim
+
+**Bug Fixes**
+* AMD Circular Test passes  
+  https://github.com/linkedin/inject/issues/78
+* Executor properly returning line numbers on errors  
+  https://github.com/linkedin/inject/issues/71
+* Improvements in localStorage Shim  
+  https://github.com/linkedin/inject/issues/69
+
+**Dev Features**
+* CJS Modules 1.0, 1.1, 1.1.1 tests
+
+***
+
+# 0.2.2
+**New Features**
+* define() globally available
+
+**Bug Fixes**
+* require() in comments no longer bring picked up  
+  https://github.com/linkedin/inject/issues/59
+* requiring with cache hits is storing the full module contents  
+  https://github.com/linkedin/inject/issues/57
+* overlapping dependencies with require.ensure only invoked once  
+  https://github.com/linkedin/inject/issues/56
+* Improved dependency extraction  
+  https://github.com/linkedin/inject/issues/33
+
+**Dev Fixes**
+* Improvements to Paperboy for static content
+* New command line options to build IE7 support and easyXDM support
+
+***
+
+# 0.2.1 (released Nov 21, 2011)
+**New Features**
+* module.setExports() support
+* Asynchronous Module Definition (AMD) support
+* lscache supports an LRU
+
+***
+
+# 0.2.0 (released Nov 15, 2011)
+**High Level Changes**
+* Released under Apache Software License 2.0
+
+**Breaks Backwards Compatibility**
+* Externalization of JSON Shim - the new JSON shim is in an external file
+
+**New Features**
+* Pointcuts - the ability to inject custom code that runs before and after a given module. Enables support of non CJS modules
+* localStorage expiration - a file can now be requested to expire out of localStorage after a specified number of seconds
+
+**Bug Fixes**
+* Resolution of localStorage limit  
+  https://github.com/linkedin/inject/issues/3
+* "this" scoped to module object  
+  https://github.com/linkedin/inject/issues/2
