@@ -1,6 +1,6 @@
 ***
 
-# 0.4.0
+# 0.4.0 (released October 26, 2012)
 **Backwards Compatibility Issues**
 * The new Cross Domain library (easyXDM) requires a new configuration
 * Public API Cleanup
@@ -26,14 +26,14 @@
 
 ***
 
-# 0.3.1
+# 0.3.1 (released July 01, 2012)
 **Bug Fixes**
 * Minified asset had syntax error due to compression  
   https://github.com/linkedin/inject/issues/133
 
 ***
 
-# 0.3.0
+# 0.3.0 (released June 13, 2012)
 **Breaks Backwards Compatibility**
 * jQuery automatic AMD support removed
 
@@ -54,7 +54,7 @@
 
 ***
 
-# 0.2.4
+# 0.2.4 (released April 11, 2012)
 **Bug Fixes**
 * Syntax Errors in Minified Source  
   https://github.com/linkedin/inject/issues/92
@@ -67,7 +67,7 @@
 
 ***
 
-# 0.2.3
+# 0.2.3 (released December 13, 2011)
 **New Features**
 * AMD Compliance (100%)
 * Modules 1.1.1 Compliance
@@ -86,7 +86,7 @@
 
 ***
 
-# 0.2.2
+# 0.2.2 (released December 06, 2011)
 **New Features**
 * define() globally available
 
