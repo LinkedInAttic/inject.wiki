@@ -1,5 +1,5 @@
-* [define(id?, dependencies?, factory);](https://github.com/amdjs/amdjs-api/wiki/AMD) - *fully supported*
-* [require API](https://github.com/amdjs/amdjs-api/wiki/require) - *fully supported* [1]
+* [define(id?, dependencies?, factory);](https://github.com/amdjs/amdjs-api/wiki/AMD) - **fully supported**
+* [require API](https://github.com/amdjs/amdjs-api/wiki/require) - **fully supported** [1]
 
 # AMD Proposal Support
 * [Loader Plugins](https://github.com/amdjs/amdjs-api/wiki/Loader-Plugins) - not supported (coming in 0.4.1) [2]
