@@ -3,7 +3,7 @@
 # 0.4.1 (next)
 **New Features**
 * Improved Debugging Support w/ new Executor Engine
-* afterDownload Pointcut to transform content post-download/fetch
+* afterFetch Pointcut to transform content post-download/fetch
 
 **Dev Features**
 * Convert to LinkJS
