@@ -1,0 +1,53 @@
+First, TRY A PULL REQUEST on the web. I swear, it will keep you more sane
+
+```
+INJECT_RELEASE_DIR
+inject_0.4.1
+a versioned release, directory friendly
+
+V_STYLE_RELEASE_X_ID
+v0.4.x
+a versioned release with the "X" build value, starting with a "v"
+
+RC_STYLE_RELEASE_ID
+0.4.1rc1
+a non "v" style release ID, never with an "X" build. The "rc" is optional
+```
+
+# Check out the code
+```
+git clone git@github.com:linkedin/inject.git INJECT_RELEASE_DIR
+git branch --track V_STYLE_RELEASE_X_ID origin/V_STYLE_RELEASE_X_ID
+git checkout V_STYLE_RELEASE_X_ID
+```
+
+# Manual Merge (if required)
+```
+git merge master
+# (resolve any conflcits if required)
+git push origin V_STYLE_RELEASE_X_ID:V_STYLE_RELEASE_X_ID
+```
+
+# Tagging the formal release
+```
+git tag -a RC_STYLE_RELEASE_ID
+git push --tags origin
+```
+
+# Build the code
+```
+git checkout V_STYLE_RELEASE_X_ID
+git submodule init
+git submodule update
+npm install
+node makefile.js build
+```
+
+# Create Release ZIP
+```
+cd artifacts
+mv inject-dev inject-V_STYLE_RELEASE_X_ID
+```
+
+Create ZIP in Finder (we'll move to tar someday...)
+Upload to github
