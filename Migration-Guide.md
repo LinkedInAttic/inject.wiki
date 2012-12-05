@@ -5,7 +5,7 @@ Looking to Upgrade Inject? This migration guide can be a huge asset. To use the 
 * **Build**: The build version number should not affect your existing install, and is always recommended as a safe upgrade.
 
 # 0.x.x Branches
-## 0.3.x => 0.4.x (unreleased)
+## 0.3.x => 0.4.x
 **Renamed APIs** the following APIs have been moved to a new location. Search/Replace can catch instances in your code.
 * require.clearCache() => Inject.clearCache()
 * require.reset() => Inject.reset()
