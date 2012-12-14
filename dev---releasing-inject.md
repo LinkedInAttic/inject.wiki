@@ -51,7 +51,7 @@ node makefile.js build
 # Create Release ZIP
 ```
 cd artifacts
-mv inject-dev inject-V_STYLE_RELEASE_X_ID
+mv inject-dev inject-RC_STYLE_RELEASE_ID
 ```
 
 Create ZIP in Finder (we'll move to tar someday...)
