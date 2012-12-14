@@ -55,4 +55,13 @@ mv inject-dev inject-RC_STYLE_RELEASE_ID
 ```
 
 Create ZIP in Finder (we'll move to tar someday...)
-Upload to github
+
+# Check out a gh-pages and put in releases!
+```
+git clone git@github.com:linkedin/inject.git inject-gh-pages
+git branch --track gh-pages origin/gh-pages
+git checkout gh-pages
+git reset --hard origin/gh-pages
+open .
+# insert release under /releases/*
+```
