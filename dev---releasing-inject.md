@@ -1,8 +1,8 @@
 First, TRY A PULL REQUEST on the web. I swear, it will keep you more sane
 
-# go to https://github.com/linkedin/inject/issues?milestone=10&sort=updated&state=closed see changes since last RC or build
-# go to https://github.com/linkedin/inject/pull/new/linkedin:v0.4.x...master where v0.4.x is your release branch target
-# Pile in issues, make sure the diff is sane, and submit. Target the milestone!
+1. go to https://github.com/linkedin/inject/issues?milestone=10&sort=updated&state=closed see changes since last RC or build
+2. go to https://github.com/linkedin/inject/pull/new/linkedin:v0.4.x...master where v0.4.x is your release branch target
+3. Pile in issues, make sure the diff is sane, and submit. Target the milestone!
 
 
 ```
