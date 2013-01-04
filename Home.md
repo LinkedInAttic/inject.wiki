@@ -6,10 +6,7 @@
 * [[Migration Guide]]
 
 ## 0.4.x
-* [[Getting Started|0.4.x Getting Started]]
-* [[Advanced Usage|0.4.x Advanced Usage]]
-* [[Building Inject From Source / Contributing|0.4.x Building Inject From Source]]
-* [[Non CJS/AMD Library Support|0.4.x addRule and Your Favorite Library]]
+All documentation is available on [http://www.injectjs.com/docs/](http://www.injectjs.com/docs/)
 
 ## 0.3.x
 * [[Getting Started|0.3.x Getting Started]]
@@ -20,5 +17,3 @@
 ## Specification Support and Notes
 * [[Roadmap]]
 * [[Changelog]]
-* [[CommonJS Support]]
-* [[AMD Support]]
