@@ -41,17 +41,30 @@ git push --tags origin
 
 # Build the code
 ```
+# this is 0.4.1 and earlier
 git checkout V_STYLE_RELEASE_X_ID
 git submodule init
 git submodule update
 npm install
 node makefile.js build
+
+# this is 0.4.2 and newer
+git checkout V_STYLE_RELEASE_X_ID
+git submodule init
+git submodule update
+npm install
+grunt build
 ```
 
 # Create Release ZIP
 ```
+# 0.4.1 and older
 cd artifacts
 mv inject-dev inject-RC_STYLE_RELEASE_ID
+
+# 0.4.2 and newer
+cd artifacts
+# zip the new artifact dir you made
 ```
 
 Create ZIP in Finder (we'll move to tar someday...)
