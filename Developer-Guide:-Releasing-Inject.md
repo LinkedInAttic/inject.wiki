@@ -1,6 +1,6 @@
 h2. Terms and Variables
-* *LAST_REV* the latest release we have done so far. Includes the "v" and does _not_ include RC `v0.4.2`
-* *NEW_REV* the release we are intending to make. Same rules as LAST_REV: `v0.4.3`
+* **LAST_REV** the latest release we have done so far. Includes the "v" and does _not_ include RC `v0.4.2`
+* **NEW_REV** the release we are intending to make. Same rules as LAST_REV: `v0.4.3`
 
 h2. Directories and Cloning
 I recommend the following directories to keep yourself sane. You don't have to blow them away... it can help with later managing pull requests, iterating on the website, etc.
@@ -70,7 +70,7 @@ h2. Tag Release Point (for built artifacts)
 
 In addition to publishing a release branch, we tag the point in which we make changes. This makes it possible for us to make additional builds (hotfixes) on top of a single release if required. Plus, it just makes the grunt process easier since now every build for inject identifies it's nearest build and contains a SHA-1 we can map to on github... meaning we know exactly what code someone is running.
 
-* *NEW_REV_RC* if this is an rc, add `-rcX` to the NEW_REV variable. Final versions do not have the `rc` suffix attached. Example: `v0.4.2-rc1`
+* **NEW_REV_RC** if this is an rc, add `-rcX` to the NEW_REV variable. Final versions do not have the `rc` suffix attached. Example: `v0.4.2-rc1`
 
 ```
 git tag -a NEW_REV_RC
