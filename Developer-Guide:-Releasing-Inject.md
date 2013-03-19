@@ -38,7 +38,14 @@ git checkout -b NEW_REV
 
 ## Update Release Branch
 
-Use one of the following strategies:
+Get into your release branch
+```
+cd linkedin
+git checkout NEW_REV
+```
+
+Use one of the following strategies...
+
 ```
 # absorb everything in master (often for a first RC)
 git rebase master
