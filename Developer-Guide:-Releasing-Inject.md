@@ -1,10 +1,10 @@
 Congratulations!(?) You're on the hook for releasing Inject!
 
-h2. Terms and Variables
+## Terms and Variables
 * **LAST_REV** the latest release we have done so far. Includes the "v" and does _not_ include RC `v0.4.2`
 * **NEW_REV** the release we are intending to make. Same rules as LAST_REV: `v0.4.3`
 
-h2. Directories and Cloning
+## Directories and Cloning
 I recommend the following directories to keep yourself sane. You don't have to blow them away... it can help with later managing pull requests, iterating on the website, etc.
 ```
 |-inject
@@ -25,7 +25,7 @@ cd YOUR_GITHUB_USERNAME && git remote add upstream git@github.com:linkedin/injec
 * You really want to blow away `master` in gh-pages... we have lots of artifacts that don't overlap
 * The upstream and "your" branches make it easier to separate work for LinkedIn (managing pull requests) and work for yourself as a contributor (sending pull requests). We all send pull requests as often as possible, so you don't have to juggle remote origins then. Sure, you could push to `upstream`, but that would just make your life more difficult unless you are *AWESOMEST GIT PERSON*
 
-h2. Create Release Branch
+## Create Release Branch
 
 These steps are needed for the FIRST RC in a series. Subsequent releases do not need this step, continue to "Update Release"
 
@@ -36,7 +36,7 @@ git checkout origin/LAST_REV
 git checkout -b NEW_REV
 ```
 
-h2. Update Release Branch
+## Update Release Branch
 
 Use one of the following strategies:
 ```
@@ -63,12 +63,12 @@ git commit -m <message>
 * Verify your changes in `git log`
 * Do a diffstat to get a general sense of the release's size  `git diff --stat -r LAST_REV -r NEW_REV`
 
-h2. Publishing Release Branch Changes
+## Publishing Release Branch Changes
 ```
 git push origin NEW_REV:NEW_REV
 ```
 
-h2. Tag Release Point (for built artifacts)
+## Tag Release Point (for built artifacts)
 
 In addition to publishing a release branch, we tag the point in which we make changes. This makes it possible for us to make additional builds (hotfixes) on top of a single release if required. Plus, it just makes the grunt process easier since now every build for inject identifies it's nearest build and contains a SHA-1 we can map to on github... meaning we know exactly what code someone is running.
 
@@ -84,7 +84,7 @@ git tag -a NEW_REV_RC
 git push origin --tags
 ```
 
-h2. Create a ZIP artifact
+## Create a ZIP artifact
 
 ```
 npm install
@@ -97,7 +97,7 @@ open ./artifacts
 1. You'll see a shiny directory with your build, based on your tag from above
 2. Archive it (we'll make a grunt task for this soon enough...)
 
-h2. Putting it on InjectJS.com
+## Putting it on InjectJS.com
 
 1. Go to your gh-pages branch
 2. Add the ZIP file
