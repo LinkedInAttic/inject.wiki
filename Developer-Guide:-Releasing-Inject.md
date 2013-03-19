@@ -1,3 +1,5 @@
+Congratulations!(?) You're on the hook for releasing Inject!
+
 h2. Terms and Variables
 * **LAST_REV** the latest release we have done so far. Includes the "v" and does _not_ include RC `v0.4.2`
 * **NEW_REV** the release we are intending to make. Same rules as LAST_REV: `v0.4.3`
