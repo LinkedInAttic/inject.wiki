@@ -1,8 +1,8 @@
 Congratulations!(?) You're on the hook for releasing Inject!
 
 ## Terms and Variables
-* **LAST_REV** the latest release we have done so far. Includes the "v" and does _not_ include RC `v0.4.2`
-* **NEW_REV** the release we are intending to make. Same rules as LAST_REV: `v0.4.3`
+* **LAST_REV** the latest release we have done so far. Includes the "v" and any RC information `v0.4.2-rc2`
+* **NEW_REV** the release we are intending to make. Same rules as LAST_REV: `v0.4.2-rc3` or `v0.4.2`
 
 ## Directories and Cloning
 I recommend the following directories to keep yourself sane. You don't have to blow them away... it can help with later managing pull requests, iterating on the website, etc.
