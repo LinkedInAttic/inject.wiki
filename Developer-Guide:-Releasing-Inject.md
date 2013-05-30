@@ -1,9 +1,9 @@
 Congratulations!(?) You're on the hook for releasing Inject!
 
 ## Terms and Variables
-* **LAST_REV** the latest release we have done so far. **do not include the RC information for this** For example: `0.4.2`
-* **NEW_REV** the release we are intending to make. Same rules as LAST_REV: `0.4.3`
-* **RC_REV** the release we are intending to make. It's the same as NEW_REV, but this one includes RC information: `0.4.3-rc1`
+* **LAST_REV** the latest _final_ release we have done so far. **do not include the RC information for this** For example, if we are releasing 0.4.3-rc2, then LAST_REV is `0.4.2`
+* **NEW_REV** is the new _final_ release we are intending to make. **do not include the RC information for this**. For example, if we are releasing 0.4.3-rc2, then NEW_REV is `0.4.3`
+* **RC_REV** the release we are intending to make. **includes RC information**. For example, if we are releasing 0.4.3-rc2, then RC_REV is `0.4.3-rc2`
 
 ## Directories and Cloning (setup)
 I recommend the following directories to keep yourself sane. You don't have to blow them away... it can help with later managing pull requests, iterating on the website, etc.
@@ -38,7 +38,7 @@ git checkout origin/LAST_REV
 git checkout -b NEW_REV
 ```
 
-## Update Release Branch (new RCs: rc2 to rcX)
+## Update Release Branch (new RCs: rc2 to rcX and final)
 
 These steps are needed for all RCs and Final versions.
 
@@ -77,7 +77,7 @@ git commit -m <message>
 ## Update package.json and bower.json
 The next task is to update the package.json and bower.json, setting the "version" your **RC_REV** value.
 
-Don't forget to commit this change. :)
+Don't forget to commit this change.
 
 ## Publishing Release Branch Changes (all RCs: rc1 to rcX and final versions)
 ```bash
@@ -92,8 +92,6 @@ git push origin YOUR_REV:YOUR_REV
 
 In addition to publishing a release branch, we tag the point in which we make changes. This makes it possible for us to make additional builds (hotfixes) on top of a single release if required. Plus, it just makes the grunt process easier since now every build for inject identifies it's nearest build and contains a SHA-1 we can map to on github... meaning we know exactly what code someone is running.
 
-* **RC_VER** if this is an rc, add `-rcX` to the NEW_REV variable. Final versions do not have the `rc` suffix attached. Example: `0.4.2-rc1` or `0.4.3`
-
 ```bash
 git tag -a RC_VER
 # add your commit message. Use github's issues to populate your message with
@@ -107,15 +105,23 @@ git push origin --tags
 ## Create a ZIP artifact (all builds)
 
 ```bash
+rm -rf node_modules
 npm install
 git submodule init
 git submodule update
-grunt build
-open ./artifacts
+grunt release
 ```
 
-1. You'll see a shiny directory with your build, based on your tag from above
-2. Archive it (we'll make a grunt task for this soon enough...)
+Inside of `/.artifacts` you will see your shiny code.
+
+## Merge Back Into Master
+Merge back into master and push! (Make sure master now has the latest package.json, bower.json, and dist/ contents)
+
+```bash
+git checkout master
+git merge NEW_REV
+git push origin master:master
+```
 
 ## Putting it on InjectJS.com
 
