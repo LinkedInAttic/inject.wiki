@@ -10,6 +10,7 @@ I recommend the following directories to keep yourself sane. You don't have to b
 ```
 |-inject
   |-linkedin
+  |-bower
   |-gh-pages
   |-yourname
 ```
@@ -18,6 +19,7 @@ I recommend the following directories to keep yourself sane. You don't have to b
 cd <your_favorite_directory>
 mkdir -p inject
 git clone git@github.com:linkedin/inject.git linkedin
+git clone git@github.com:linkedin/inject-bower.git bower
 git clone git@github.com:linkedin/inject.git gh-pages
 git clone git@github.com: YOUR_GITHUB_USERNAME /inject.git YOUR_GITHUB_USERNAME
 cd gh-pages && git checkout origin/gh-pages && git checkout -b gh-pages && git branch -D master && cd ..
@@ -74,11 +76,6 @@ git commit -m <message>
 * Verify your changes in `git log`
 * Do a diffstat to get a general sense of the release's size  `git diff --stat -r LAST_REV -r NEW_REV`
 
-## Update package.json and bower.json
-The next task is to update the package.json and bower.json, setting the "version" your **RC_REV** value.
-
-Don't forget to commit this change.
-
 ## Publishing Release Branch Changes (all RCs: rc1 to rcX and final versions)
 ```bash
 git push origin NEW_REV:NEW_REV
@@ -114,18 +111,23 @@ grunt release
 
 Inside of `/.artifacts` you will see your shiny code.
 
-## Merge Back Into Master
-Merge back into master and push! (Make sure master now has the latest package.json, bower.json, and dist/ contents)
+## Update Bower Reference (final builds only for now)
+Once you've got a ZIP file, you can update bower. Grab the zip file, crack it open, and put the contents into the `bower/dist` directory.
+
+Then, update the `bower.json` to reflect the proper version, which should be NEW_REV. Commit that change.
+
+Create a tag `git tag -a NEW_REV` and then push it all up
 
 ```bash
-git checkout master
-git merge NEW_REV
-git push origin master:master
+git push origin
+git push origin --tags
 ```
 
-## Putting it on InjectJS.com
+Bower will automatically pick up these changes.
 
-1. Go to your gh-pages branch
+## Putting the ZIP on InjectJS.com
+
+1. Go to your gh-pages checkout
 2. Add the ZIP file
 3. Edit the download page (and the home page for a final release)
 4. Use `jekyll --server` to verify it looks good
