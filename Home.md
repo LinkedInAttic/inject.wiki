@@ -1,9 +1,7 @@
 # Inject Wiki
 
-## All Versions
-* [[CommonJS Module Examples]]
-* [[Common Minification Problems]]
-* [[Migration Guide]]
+## Source Dev
+* [[Releasing Inject|Developer Guide: Releasing Inject]]
 
 ## 0.4.x
 All documentation is available on [http://www.injectjs.com/docs/](http://www.injectjs.com/docs/)
